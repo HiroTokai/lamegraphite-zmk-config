@@ -1,4 +1,3 @@
-<<<<<<< HEAD
  #FILL IN below field with a value like {qmk_keyboard: corne_rotated, layout_name: LAYOUT_split_3x5_3}
 # or {ortho_layout: {split: true, rows: 3, columns: 5, thumbs: 3}}
 # see https://github.com/caksoylar/keymap-drawer/blob/main/KEYMAP_SPEC.md#layout
@@ -54,5 +53,3 @@ layers:
     - null
     - null
     - {type: held}
-=======
->>>>>>> c17a60564dae2606a91ac3f8091d1e3ad7cd6e97
