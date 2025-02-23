@@ -1,15 +1,6 @@
 layers:
   default:
-  - - B
-    - L
-    - D
-    - W
-    - Z
-    - {t: '''', s: _}
-    - F
-    - O
-    - U
-    - J
+  - [B, L, D, W, Z, '''', F, O, U, J]
   - - {t: N, h: ⌘}
     - {t: R, h: ⎇}
     - {t: T, h: ⌃}
@@ -28,7 +19,7 @@ layers:
     - K
     - P
     - {t: ., s: '>'}
-    - {t: '-', s: '"'}
+    - _
     - {t: ',', s: <}
   - - {t: ↹, h: nav}
     - {t: /, h: num, s: '?'}
@@ -65,7 +56,7 @@ layers:
     - \
     - '1'
     - '2'
-    - '&kn N3'
+    - '3'
     - {t: '`', s: '~'}
   - - {t: ▽, type: trans}
     - {type: held}
