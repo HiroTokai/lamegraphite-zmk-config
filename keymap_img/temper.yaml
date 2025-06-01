@@ -1,7 +1,8 @@
+layout: {zmk_keyboard: temper}
 layers:
   default:
   - [B, L, D, W, Z, '''', F, O, U, J]
-  - - {t: N, h: ⌘}
+  - - N
     - {t: R, h: ⎇}
     - {t: T, h: ⌃}
     - {t: S, h: ⇧}
@@ -10,7 +11,7 @@ layers:
     - {t: H, h: ⇧}
     - {t: A, h: ⌃}
     - {t: E, h: ⎇}
-    - {t: I, h: ⌘}
+    - I
   - - Q
     - X
     - M
