@@ -1,16 +1,25 @@
 layout: {zmk_keyboard: temper}
 layers:
   default:
-  - [B, L, D, W, Z, '''', F, O, U, J]
+  - - B
+    - L
+    - D
+    - W
+    - Z
+    - {t: '''', s: _}
+    - F
+    - O
+    - U
+    - J
   - - N
-    - {t: R, h: ⎇}
+    - R
     - {t: T, h: ⌃}
     - {t: S, h: ⇧}
     - G
     - Y
     - {t: H, h: ⇧}
     - {t: A, h: ⌃}
-    - {t: E, h: ⎇}
+    - E
     - I
   - - Q
     - X
@@ -20,131 +29,48 @@ layers:
     - K
     - P
     - {t: ., s: '>'}
-    - _
+    - {t: '-', s: '"'}
     - {t: ',', s: <}
-  - - {t: ↹, h: nav}
+  - - ↹
     - {t: /, h: num, s: '?'}
     - SPACE
-    - BACKSPACE
+    - {t: BACKSPACE, h: ⎇}
     - ENTER
-    - {t: ;, h: sym, s: ':'}
+    - {t: ;, h: fun, s: ':'}
   num:
-  - - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: '[', s: '{'}
-    - '7'
-    - '8'
-    - '9'
-    - {t: ']', s: '}'}
-  - - ⌘
-    - ⎇
-    - ⌃
-    - ⇧
-    - {t: ▽, type: trans}
-    - {t: '=', s: +}
-    - '4'
-    - '5'
-    - '6'
-    - {t: ;, s: ':'}
-  - - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - \
-    - '1'
-    - '2'
-    - '3'
-    - {t: '`', s: '~'}
-  - - {t: ▽, type: trans}
-    - {type: held}
-    - {t: ▽, type: trans}
-    - {t: '-', s: _}
-    - '0'
-    - {t: ., s: '>'}
-  sym:
+  - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '0']
   - - '!'
+    - '@'
     - '&'
-    - '*'
-    - '{'
-    - '}'
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-  - - {t: ;, s: ':'}
     - $
     - '%'
-    - ^
-    - +
-    - {t: ▽, type: trans}
-    - ⇧
-    - ⌃
-    - ⎇
-    - ⌘
-  - - '~'
-    - ':'
-    - '@'
+    - '*'
     - '#'
-    - '|'
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-  - - (
+    - (
     - )
-    - _
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {type: held}
-  nav:
-  - - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - ↑
-    - {t: ▽, type: trans}
-    - ESC
-  - - ⌘
-    - ⎇
-    - ⌃
-    - ⇧
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - ←
-    - ↓
-    - →
-    - {t: ▽, type: trans}
-  - - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - Ctl+C
-    - Ctl+V
-    - Ctl+A
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-  - - {type: held}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
+    - {t: '=', s: +}
+  - - ^
     - HOME
     - END
+    - ↑
+    - ↓
+    - ←
+    - →
+    - {t: '[', s: '{'}
+    - {t: ']', s: '}'}
+    - \
+  - - {t: ▽, type: trans}
+    - {type: held}
     - {t: ▽, type: trans}
+    - ⇧
+    - ⌘
+    - {t: '`', s: '~'}
   fun:
   - - {t: ▽, type: trans}
     - MUTE
     - VOL DN
     - VOL UP
-    - OUT USB
+    - OUT TOG
     - {t: ▽, type: trans}
     - F7
     - F8
@@ -164,13 +90,13 @@ layers:
     - PREV
     - PP
     - NEXT
-    - OUT BLE
+    - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - F1
     - F2
     - F3
     - F10
-  - - {type: held}
+  - - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
