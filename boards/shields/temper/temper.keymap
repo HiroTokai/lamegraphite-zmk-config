@@ -13,7 +13,7 @@
 #define NUM 1
 #define FUN 2
 
-
+/ {
     behaviors {
         sqt_unds: apostrophe_underscore {
             compatible = "zmk,behavior-mod-morph";
