@@ -11,16 +11,7 @@ layers:
     - O
     - U
     - J
-  - - N
-    - R
-    - {t: T, h: ⌃}
-    - {t: S, h: ⇧}
-    - G
-    - Y
-    - {t: H, h: ⇧}
-    - {t: A, h: ⌃}
-    - E
-    - I
+  - [N, R, T, S, G, Y, H, A, E, I]
   - - Q
     - X
     - M
@@ -33,8 +24,8 @@ layers:
     - {t: ',', s: <}
   - - ↹
     - {t: /, h: num, s: '?'}
-    - SPACE
-    - BACKSPACE
+    - {t: SPACE, h: ⇧}
+    - {t: BACKSPACE, h: ⌃}
     - {t: ENTER, h: ⎇}
     - {t: ;, h: fun, s: ':'}
   num:
